@@ -20,7 +20,7 @@ Incluye manejo de excepciones, validación de entradas y soporte para decimales.
 
 ## Tecnologías usadas
 
-- **Java 17** (o superior)
+- **Java 17**
 - **API REST** de [ExchangeRate](https://www.exchangerate-api.com/)
 - **Gson** para parseo de JSON
 - **Git** y **GitHub** para control de versiones
