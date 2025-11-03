@@ -1,4 +1,4 @@
-# Conversor de Monedas en Java 💰
+# Conversor de Monedas en Java
 
 Este proyecto es un **conversor de monedas** desarrollado en **Java**, que permite convertir entre **USD, ARS, BRL y COP** usando la **API de ExchangeRate**.  
 Incluye manejo de excepciones, validación de entradas y soporte para decimales.
